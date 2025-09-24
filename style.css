@@ -1,0 +1,664 @@
+ @font-face {
+      font-family: 'Quilin';
+      src: url('fonts/Quilin\ Regular.otf') format('truetype');
+      font-weight: normal;
+      font-style: normal;
+    }
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+   font-family: 'Quilin Regular', serif;
+  background-color: #fffaf0;
+}
+
+.top-bar {
+  font-family: 'Quilin Regular', serif;
+  display: flex;
+  align-items: center;
+  justify-content: center; 
+  padding: 15px 30px;
+  background: #fffaf0;
+  gap: 20px;
+  width: 100%;
+  position: relative;
+}
+.top-bar::after{
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 200px;
+  width: 80%;
+  height: 2px;
+  background: #F4D9D2;
+  gap: 20px;
+  top: 101px;
+}
+.logo {
+  font-size: 36px;
+  color: #BE2233;
+  font-family: 'Quilin', serif;
+  font-weight: 400;
+}
+
+.search-container {
+  position: relative;
+  flex: 1; 
+  max-width: 500px;
+}
+
+.search-container input {
+  width: 100%;
+  padding: 12px 40px 12px 15px;
+  border: none;
+  border-radius: 5px;
+  background-color: #f4c7c3;
+  font-size: 24px;
+  color: #CC876A;
+  height: 44px;
+  font-family: 'Quilin Regular', serif;
+
+}
+
+.search-container input::placeholder {
+  color: #CC876A;
+  opacity: 0.8;
+     font-family: 'Quilin Regular', serif;
+
+}
+
+.search-container button {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.search-container button img {
+  width: 18px;
+  height: 18px;
+}
+
+.user-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: 14px;
+  color: #CC876A;
+  gap: 0px;
+  font-family: 'Quilin Regular', serif;
+
+}
+.usuario{
+  color: #346D9E;
+     font-family: 'Quilin', serif;
+
+
+}
+.user-actions img {
+  width: 20px;
+  height: 20px;
+  margin-bottom: 5px;
+}
+
+.usuario, .cadastro {
+  cursor: pointer;
+     font-family: 'Quilin Regular', serif;
+
+}
+
+.usuario:hover,
+.cadastro:hover {
+  text-decoration: underline;
+}
+
+.icons-compra {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icons-compra img {
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+}
+.contador {
+  position: relative;  
+  display: inline-block;
+}
+
+.contador img {
+  width: 26px;   
+  height: 26px;
+  display: block; 
+}
+
+.contador .numero {
+  position: absolute;
+  top: 50%;      
+  left: 50%;
+  transform: translate(-50%, -50%); 
+  font-weight: bold;
+  color: white;   
+  pointer-events: none; 
+}
+.nav-background {
+    width: 100%;
+    height: 5em;
+    background-color: #fffdf0; 
+}
+.nav-content {
+    width: 80%;
+    position: relative;
+    top: 100%;
+    left: 57%;
+    transform: translate(-50%, -50%);
+}
+
+#a-nav-casacos {
+    color: #345d9e;
+    font-size: 25px;
+     font-family: 'Quilin Regular', serif;
+    font-weight: 1000;
+    text-decoration: none;
+
+}
+
+#a-nav-body {
+    color: #345d9e;
+    font-size: 25px;
+    font-family: "Quilin Regular", serif;
+    font-weight: 1000;
+    text-decoration: none;
+    padding-left: 25px;
+
+}
+
+#a-nav-cropped {
+    color: #345d9e;
+    font-size: 25px;
+       font-family: 'Quilin Regular';
+    font-weight: 1000;
+    text-decoration: none;
+    padding-left: 25px;
+
+}
+
+#a-nav-tshirt {
+    color: #345d9e;
+    font-size: 25px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 1000;
+    text-decoration: none;
+    padding-left: 25px;
+
+}
+
+#a-nav-dress {
+    color: #345d9e;
+    font-size: 25px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 1000;
+    text-decoration: none;
+    padding-left: 25px;
+
+}
+
+#a-nav-jaquets {
+    color: #345d9e;
+    font-size: 25px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 1000;
+    text-decoration: none;
+    padding-left: 25px;
+
+}
+
+#a-nav-shorts {
+    color: #345d9e;
+    font-size: 25px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 1000;
+    text-decoration: none;
+    padding-left: 25px;
+
+}
+
+#a-nav-pants {
+    color: #345d9e;
+    font-size: 25px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 1000;
+    text-decoration: none;
+    padding-left: 25px;
+
+}
+
+#a-nav-shoes {
+    color: #345d9e;
+    font-size: 25px;
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 1000;
+    text-decoration: none;
+    padding-left: 25px;
+
+}
+
+#a-nav-accessories {
+    color: #345d9e;
+    font-size: 25px;
+      font-family: 'Quilin Regular', serif;
+    font-weight: 1000;
+    text-decoration: none;
+    padding-left: 25px;
+
+}
+.nav-background2::after{
+  content: "";
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 385px;
+  background-color: #F08AA0;
+  gap: 20px;
+  top: 200px;
+}
+.logotipo{
+  position: absolute;
+  top: 280px;
+  left: 425px;
+}
+.sub-logo{
+  position: absolute;
+  top: 380px;
+  left: 500px;
+}
+.images-litlle, .img1{
+   position: absolute;
+   top: 200px;
+}
+.images-litlle, .img2{
+   position: absolute;
+   top: 400px;
+}
+.images-litlle, .img3{
+   position: absolute;
+   top: 200px;
+   left: 1350px;
+}
+.images-litlle, .img4{
+   position: absolute;
+   top: 511px;
+   left: 1005px;
+}
+.images-litlle, .b1{
+  position: absolute;
+  top: 550px;
+  left: 700px;
+  cursor: pointer;
+}
+.images-litlle, .b2{
+  position: absolute;
+  top: 550px;
+  left: 720px;
+  cursor: pointer;
+}
+.images-litlle, .b3{
+  position: absolute;
+  top: 550px;
+  left: 740px;
+  cursor: pointer;
+}
+.lançamentos, h1{
+  position: absolute;
+  top: 600px;
+  left: 590px;
+  color: #CC876A;
+  font-size: 36px;
+  font-family: "Quilin Regular", serif;
+
+}
+.roupas-lancamentos {
+  font-family: 'Quilin Regular', serif;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-top: 520px;
+}
+
+.roupa {
+  background: white; 
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.roupa img {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.span-lancamento {
+  background: #2f4f77;
+  color: #fff;
+  font-size: 12px;
+  padding: 5px 15px;
+  border-radius: 8px;
+  display: inline-block;
+  margin-bottom: 15px;
+     font-family: 'Quilin Regular', serif;
+}
+
+.roupa h3 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #b76e79; 
+  margin-bottom: 8px;
+     font-family: 'Quilin Regular', serif;
+}
+
+.roupa .preco {
+  font-size: 20px;
+  font-weight: bold;
+  color: #2f4f77;
+  margin-bottom: 5px;
+}
+
+.roupa .pix {
+  font-size: 14px;
+  color: #2f4f77;
+}
+
+.roupa .esgotado {
+  font-size: 20px;
+  font-weight: bold;
+  color: #2f4f77;
+  margin-bottom: 5px;
+}
+
+.roupa .aviso {
+  font-size: 14px;
+  color: #2f4f77;
+}
+.roupa-acessorios {
+  display: flex;              
+  justify-content: center;    
+  align-items: center;        
+  gap: 40px;                  
+  margin-top: 50px;           
+}
+
+.roupa-acessorios div {
+  display: inline-block;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.roupa-acessorios h4 {
+  font-size: 80px;
+  font-family: 'Georgia', serif;
+  color: white;
+  position: absolute;
+  top: 1630px;
+  left: 280px;
+  text-shadow: black;
+}
+.roupa-acessorios h5 {
+  font-size: 80px;
+  font-family: 'Georgia', serif;
+  color: white;
+  position: absolute;
+  top: 1630px;
+  left: 870px;
+  text-shadow: black;
+}
+.promoçao{
+  font-size: 50px;
+    color: #CC876A;
+    position: absolute;
+    top: 1930px;
+    left: 680px;
+}
+.roupas-promoçao {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 100px;
+}
+
+.roupa {
+  background: white; 
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  font-family: 'Quilin Regular', serif;
+
+}
+
+.roupa img {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+.span-lancamento {
+  background: #2f4f77;
+  color: #fff;
+  font-size: 12px;
+  padding: 5px 15px;
+  border-radius: 8px;
+  display: inline-block;
+  margin-bottom: 10px;
+  position: absolute;
+  left: 140px;
+  top: 250px;
+  gap: 30px;
+}
+
+.roupa h3 {
+  font-size: 18px;
+  font-weight: bold;
+  color: #b76e79; 
+  margin-bottom: 8px;
+  text-align: left;
+}
+
+.roupa .preco {
+     font-family: 'Quilin Regular', serif;
+  font-size: 20px;
+  font-weight: bold;
+  color: #2f4f77;
+  margin-bottom: 5px;
+  text-align: left;
+}
+
+.roupa .pix {
+  font-size: 14px;
+  color: #2f4f77;
+  text-align: left;
+     font-family: 'Quilin Regular', serif;
+}
+
+.roupa .esgotado {
+  font-size: 20px;
+  font-weight: bold;
+  color: #2f4f77;
+  margin-bottom: 5px;
+  text-align: left;
+}
+
+.roupa .aviso {
+  font-size: 14px;
+  color: #2f4f77;
+  text-align: left;
+}
+.rodape {
+  background-color: #1d5fa7; 
+  color: white;
+  padding: 250px 20px 20px;
+  font-family: 'Quilin Regular', serif;
+  width: 100%;
+  position: absolute;
+  content: "";
+  top: 2550px;
+  height: 100%;
+}
+.nome-eslogan{
+  position: absolute;
+  top: 50px;
+  left: 30px;
+}
+.nome-eslogan h3{
+  color: #CCAD6E;
+}
+.newsletter {
+  position: absolute;
+  top: 30px;
+  left: 900px;
+  margin: 20px 0;
+}
+
+.newsletter form {
+  display: flex;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.newsletter input {
+  padding: 18px 20px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  background-color: #f5dcd7; 
+  color: #c5a064; 
+  font-weight: bold;
+  width: 400px;
+}
+
+.newsletter input::placeholder {
+  color: #c5a064; 
+  font-weight: bold;
+     font-family: 'Quilin Regular', serif;
+}
+
+.newsletter button {
+  background-color: #cd8366; 
+  border: none;
+  padding: 12px 25px;
+  color: #fff;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: 'Quilin Regular', serif;
+
+}
+
+.newsletter button:hover {
+  background-color: #b86d50; }
+
+
+.rodape-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.rodape-coluna {
+  flex: 1;
+  min-width: 200px;
+  margin: 10px;
+}
+.rodape-redes{
+   position: absolute;
+   top: 300px;
+   left: 160px;
+   gap: 60px;
+}
+.rodape-coluna img{
+   position: absolute;
+   top: 275px;
+   left: 1010px;
+}
+.rodape-coluna h3 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  
+}
+.rodape-coluna p{
+  color: #c5a064;
+  font-size: 16px;
+}
+
+.rodape-coluna ul {
+  list-style: none;
+  padding: 0;
+}
+
+.rodape-coluna ul li {
+  margin-bottom: 8px;
+  color: #CCAD6E;
+  font-size: 16px;
+}
+.rodape-coluna {
+  display: flex;
+  flex-direction: column;   
+  align-items: flex-start;  
+  gap: 12px;                
+  padding: 8px 0;
+}
+
+
+.rodape-coluna .contato-item {
+  display: flex;
+  align-items: center; 
+  gap: 10px;           
+  margin: 0;
+}
+
+.rodape-coluna .contato-item img {
+  width: 20px;
+  height: 20px;
+  display: block;   
+  object-fit: contain;
+  position: static;
+  left: auto;
+  top: auto;
+}
+
+.rodape-coluna .contato-text {
+  display: inline-block;
+  margin: 0;
+  font-size: 14px;
+  color: inherit; 
+}
+
+
+.rodape-bottom {
+  text-align: center;
+  margin-top: -350px;
+  border-top: 2px solid #F4D9D2;
+  padding-top: 15px;
+  font-size: 36px;
+}
+.rodape-bottom p{
+  font-size: 36px;
+  margin-top: 400px;
+  text-align: center;
+  padding-top: 15px;
+}
